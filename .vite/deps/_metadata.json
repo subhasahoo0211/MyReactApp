@@ -1,15 +1,8 @@
 {
-  "hash": "4b17a3a9",
+  "hash": "91ff6cdc",
   "configHash": "2d30e65a",
-  "lockfileHash": "5943fe7a",
-  "browserHash": "41eb71d0",
-  "optimized": {
-    "react": {
-      "src": "../../node_modules/react/index.js",
-      "file": "react.js",
-      "fileHash": "305f20e6",
-      "needsInterop": true
-    }
-  },
+  "lockfileHash": "e3b0c442",
+  "browserHash": "35a1ecb4",
+  "optimized": {},
   "chunks": {}
 }
